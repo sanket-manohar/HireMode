@@ -1,4 +1,4 @@
-# 05 · Application Tracker (`track`)
+# 🎯 05 · Application Tracker (`track`)
 
 Keep every application in one simple table. The user keeps their own copy (CSV, Excel, Google Sheets or Notion) using `templates/tracker.csv`.
 
@@ -16,7 +16,7 @@ Side exits: `Rejected`, `Ghosted` (no reply after 21 days), `Withdrawn`.
 ```
 PIPELINE (this week)
 Applied 14 · Screening 3 · Interview 2 · Offer 0
-Response rate: 21%  (goal: 20%+ ✅)
+Response rate: 21%  (goal 20%+) W ✅
 
 Due today:
 • Follow up with Acme (applied 8 days ago)

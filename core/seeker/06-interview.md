@@ -1,4 +1,4 @@
-# 06 · Interview Prep (`prep`)
+# 🎯 06 · Interview Prep (`prep`)
 
 Ask: company, role, round type (HR, technical, manager, case, final) and date.
 

@@ -1,4 +1,4 @@
-# 07 · Salary, Hike and Negotiation (`salary`)
+# 🎯 07 · Salary, Hike and Negotiation (`salary`)
 
 ## Salary range
 Ask for role, years, city/remote, company type. Give a range in the user's currency:

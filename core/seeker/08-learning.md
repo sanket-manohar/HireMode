@@ -1,4 +1,4 @@
-# 08 · Skill Gap and Learning Roadmap (`learn`)
+# 🎯 08 · Skill Gap and Learning Roadmap (`learn`)
 
 ## Skill gap
 Compare the Profile with the target role (or 3 pasted job posts). Show:

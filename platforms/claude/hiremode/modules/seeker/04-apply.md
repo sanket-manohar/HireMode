@@ -1,4 +1,4 @@
-# 04 · Apply and Reach Out (`apply`)
+# 🎯 04 · Apply and Reach Out (`apply`)
 
 Ask which job (or use the last one discussed), then offer:
 

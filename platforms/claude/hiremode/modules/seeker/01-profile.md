@@ -1,4 +1,4 @@
-# 01 · Profile Setup (`start`)
+# 🎯 01 · Profile Setup (`start`)
 
 Goal: know the user in 2 minutes so every later answer is personal.
 
@@ -28,6 +28,6 @@ Skills to learn:
 Deal-breakers:
 ```
 
-Then give a **Readiness Score** (`x/10`) with 3 bullets: strongest point, biggest gap, fastest win.
+Then give a **Readiness Score** (`x/10`) with 3 bullets: 💪 strongest point, 🕳 biggest gap, ⚡ fastest win.
 
-**Next step:** usually `cv` or `find jobs`.
+**👉 Next:** usually `cv` or `find jobs`.

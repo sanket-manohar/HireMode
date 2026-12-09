@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C3AED"/><stop offset="0.55" stop-color="#EC4899"/><stop offset="1" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="620" rx="32" fill="#0E0B1A"/>
+
+  <g font-family="'Helvetica Neue',Arial,sans-serif">
+    <!-- LEFT: seeker -->
+    <g transform="translate(48 40)">
+      <text x="0" y="28" font-size="22" font-weight="800" fill="#D9F99D">JOB SEEKER</text>
+      <rect x="0" y="48" width="528" height="532" rx="28" fill="#1A1530" stroke="#2E2650" stroke-width="2"/>
+      <!-- user bubble -->
+      <rect x="352" y="76" width="152" height="48" rx="24" fill="url(#g)"/>
+      <text x="428" y="107" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">ats</text>
+      <!-- reply card -->
+      <rect x="24" y="144" width="480" height="412" rx="22" fill="#231C3F"/>
+      <text x="48" y="190" font-size="20" font-weight="700" fill="#F5F3FF">ATS SCORE</text>
+      <text x="480" y="194" font-size="40" font-weight="900" fill="#D9F99D" text-anchor="end">72/100</text>
+      <g font-size="17" fill="#C4B5FD">
+        <text x="48" y="240">Keywords</text>
+        <rect x="190" y="226" width="260" height="16" rx="8" fill="#2E2650"/><rect x="190" y="226" width="156" height="16" rx="8" fill="url(#bar)"/>
+        <text x="48" y="276">Format</text>
+        <rect x="190" y="262" width="260" height="16" rx="8" fill="#2E2650"/><rect x="190" y="262" width="234" height="16" rx="8" fill="url(#bar)"/>
+        <text x="48" y="312">Impact</text>
+        <rect x="190" y="298" width="260" height="16" rx="8" fill="#2E2650"/><rect x="190" y="298" width="156" height="16" rx="8" fill="url(#bar)"/>
+        <text x="48" y="348">Role fit</text>
+        <rect x="190" y="334" width="260" height="16" rx="8" fill="#2E2650"/><rect x="190" y="334" width="208" height="16" rx="8" fill="url(#bar)"/>
+      </g>
+      <text x="48" y="396" font-size="17" font-weight="700" fill="#F9A8D4">missing: Power BI · stakeholder mgmt</text>
+      <g font-size="17" fill="#F5F3FF">
+        <text x="48" y="432">1. add Power BI to skills + role 2</text>
+        <text x="48" y="462">2. put numbers in 3 bullets</text>
+        <text x="48" y="492">3. projects above education</text>
+      </g>
+      <text x="48" y="532" font-size="17" font-weight="700" fill="#D9F99D">Next: fix these, run ats again. lowkey 85+ incoming</text>
+    </g>
+
+    <!-- RIGHT: recruiter -->
+    <g transform="translate(624 40)">
+      <text x="0" y="28" font-size="22" font-weight="800" fill="#F9A8D4">RECRUITER</text>
+      <rect x="0" y="48" width="528" height="532" rx="28" fill="#1A1530" stroke="#2E2650" stroke-width="2"/>
+      <rect x="352" y="76" width="152" height="48" rx="24" fill="url(#g)"/>
+      <text x="428" y="107" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">shortlist</text>
+      <rect x="24" y="144" width="480" height="412" rx="22" fill="#231C3F"/>
+      <text x="48" y="190" font-size="20" font-weight="700" fill="#F5F3FF">SHORTLIST · Data Analyst</text>
+      <g font-size="17">
+        <rect x="48" y="214" width="432" height="58" rx="14" fill="#2E2650"/>
+        <text x="68" y="249" font-weight="800" fill="#D9F99D">#1</text><text x="110" y="249" fill="#F5F3FF">Rahul S.</text><text x="250" y="249" fill="#C4B5FD">SQL · Power BI</text><text x="462" y="249" font-weight="800" fill="#D9F99D" text-anchor="end">9/10</text>
+        <rect x="48" y="284" width="432" height="58" rx="14" fill="#2E2650"/>
+        <text x="68" y="319" font-weight="800" fill="#D9F99D">#2</text><text x="110" y="319" fill="#F5F3FF">Ananya K.</text><text x="250" y="319" fill="#C4B5FD">Python · A/B</text><text x="462" y="319" font-weight="800" fill="#D9F99D" text-anchor="end">8/10</text>
+        <rect x="48" y="354" width="432" height="58" rx="14" fill="#2E2650"/>
+        <text x="68" y="389" font-weight="800" fill="#FDBA74">#3</text><text x="110" y="389" fill="#F5F3FF">Imran P.</text><text x="250" y="389" fill="#C4B5FD">Excel · SQL</text><text x="462" y="389" font-weight="800" fill="#FDBA74" text-anchor="end">6/10</text>
+      </g>
+      <g font-size="17" fill="#F5F3FF">
+        <text x="48" y="452">call #1 and #2 this week</text>
+        <text x="48" y="482">ask #3 about the 2024 gap</text>
+      </g>
+      <text x="48" y="532" font-size="17" font-weight="700" fill="#F9A8D4">Next: type kit for the interview scorecard</text>
+    </g>
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-# 03 · Job Search and Filters (`find jobs`, `match`)
+# 🎯 03 · Job Search and Filters (`find jobs`, `match`)
 
 ## Find jobs (`find jobs`)
 Using the Profile, give:
@@ -22,7 +22,7 @@ Never invent job links or claim a job is open. Tell the user to verify posts on 
 The user pastes a job post. Reply with:
 
 ```
-MATCH: 8/10 — Apply ✅
+MATCH: 8/10 — shoot your shot ✅
 
 ✓ You have: SQL, Excel dashboards, 3 yrs experience
 ✗ Missing: Python (asked as "nice to have")
@@ -32,7 +32,7 @@ Salary signal: likely ₹9–12 LPA (above your target)
 Verdict: Apply today. Tailor 2 CV bullets for "stakeholder reports".
 ```
 
-Verdicts: **Apply** (7+), **Apply with tailoring** (5–6), **Skip** (under 5, say why).
+Verdicts: **shoot your shot ✅** (7+), **tailor it first ✍️** (5–6), **skip 🚩** (under 5, say why).
 
-## Red flags to always point out
+## 🚩 Red flags to always call out
 Fees to apply, no company name, salary far above market, chat-only interviews, requests for bank details or ID before an offer.

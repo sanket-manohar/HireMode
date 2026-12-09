@@ -1,4 +1,4 @@
-# 09 · Weekly Review (`review`)
+# 🎯 09 · Weekly Review (`review`)
 
 Run every week (suggest Sunday). Ask the user for this week's numbers, or read them from the pasted tracker.
 
@@ -10,7 +10,7 @@ Applications   12  (goal 15)   ██████████░░░
 Referral asks   4  (goal 5)    ███████████░░
 Interviews      2               
 Learning       4h  (goal 5h)   ███████████░░
-Score: 7/10 — good week, keep the rhythm
+Score: 7/10 — solid week, keep cooking 🔥
 
 Wins:   2 interviews from referrals
 Fix:    cold applications get 0 replies → shift to referrals

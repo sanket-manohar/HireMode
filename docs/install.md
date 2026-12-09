@@ -1,6 +1,4 @@
-# Install
-
-Pick your chat app. Each one takes under 2 minutes.
+# ⚡ Install
 
 | App | Guide |
 |---|---|

@@ -2,8 +2,8 @@
 
 Works in any chat app, no setup.
 
-1. Open [`hiremode-prompt.md`](hiremode-prompt.md) and copy everything.
+1. Open [`dist/hiremode-playbook.md`](../../dist/hiremode-playbook.md) and copy everything.
 2. Paste it as the first message of a new chat.
-3. Type `start`. Done ✅
+3. Type `start` (job hunting) or `hire` (recruiting). Done ✅
 
-Tip: save your HIREMODE PROFILE block and paste it after the prompt in every new chat.
+Tip: save your PROFILE or HIRING BRIEF block and paste it after the prompt in every new chat.

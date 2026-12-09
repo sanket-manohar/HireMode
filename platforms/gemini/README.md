@@ -3,7 +3,7 @@
 1. Open **Gems → New Gem**.
 2. **Name:** `HireMode`
 3. **Instructions:** paste everything from [`instructions.md`](instructions.md).
-4. **Knowledge:** add all 10 files from [`/core`](../../core) and [`templates/tracker.csv`](../../templates/tracker.csv).
+4. **Knowledge:** add [`dist/hiremode-playbook.md`](../../dist/hiremode-playbook.md) (one file).
 5. Press **Save**. Done ✅
 
-Can't add files? Paste the [one-paste prompt](../any-chat/) into the Instructions box instead.
+Can't add files? Paste the [one-paste prompt](../any-chat/README.md) into the Instructions box instead.

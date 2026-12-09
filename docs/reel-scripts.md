@@ -1,4 +1,4 @@
-# Reel Scripts (15–30 sec)
+# 🎬 Reel Scripts (15–30 sec)
 
 **1. "My CV got 41/100"**
 Hook: "My CV scored 41 out of 100. Watch this."
@@ -20,4 +20,14 @@ Hook: "I tracked 30 applications. Here's what I learned."
 Show: `review` → weekly score → plan.
 End: "Type review every Sunday."
 
-Hashtags: #HireMode #JobSearch #CVTips #ResumeTips #CareerGrowth #JobHunt #SalaryHike #InterviewTips
+Hashtags: #HireMode #JobSearch #CVTips #ResumeTips #Recruiting #HiringTips #JobHunt #SalaryHike #InterviewTips #GenZCareers
+
+**5. "Recruiters, stop doing this"**
+Hook: "Your job post says rockstar ninja. That's why nobody applies."
+Show: paste old post → `jd` → clean post with salary range + post score.
+End: "Hiring? Type hire."
+
+**6. "I screened 50 CVs in 5 minutes"**
+Hook: "POV: 50 CVs, 1 coffee."
+Show: paste brief + CVs → `shortlist` → ranked table.
+End: "Fair, fast, free. HireMode."

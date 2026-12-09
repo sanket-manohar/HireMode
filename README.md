@@ -1,89 +1,110 @@
 <div align="center">
 
-# 🚀 HireMode
+<img src="assets/banner.svg" alt="HireMode: turn your chat into a job-hunting machine" width="100%">
 
-### Turn your chat into a job-hunting machine.
+<br>
 
-CV · ATS score · Job search · Applications · Tracker · Interviews · Salary · Learning
+**your CV, job hunt, interviews and salary talks, in one chat. and if you're hiring, we got you too.**
 
-**Free. No sign-up. Installs in 2 minutes.**
+<img src="https://img.shields.io/badge/price-free-D9F99D?style=for-the-badge&labelColor=0E0B1A" alt="free">
+<img src="https://img.shields.io/badge/setup-2_min-F9A8D4?style=for-the-badge&labelColor=0E0B1A" alt="2 min setup">
+<img src="https://img.shields.io/badge/sign--up-none-C4B5FD?style=for-the-badge&labelColor=0E0B1A" alt="no sign-up">
+<img src="https://img.shields.io/badge/license-MIT-FDBA74?style=for-the-badge&labelColor=0E0B1A" alt="MIT">
+
+[⚡ Install](#-install-in-2-min) · [🎯 Seeker commands](#-job-seeker-commands) · [🧲 Recruiter commands](#-recruiter-commands) · [👀 Demo](#-see-it-in-action)
 
 </div>
 
 ---
 
-## Why HireMode?
+## 💅 what is this?
 
-Job hunting is not just searching. It is a system. HireMode gives your chat app that system:
+Job hunting is not "apply and pray". It's a system. HireMode drops that system into the chat app you already use.
 
-| You need | Type | You get |
-|---|---|---|
-| A strong CV | `cv` | ATS-friendly CV with numbers in every line |
-| To beat the ATS | `ats` | Score out of 100 + exact fixes |
-| The right jobs | `find jobs` | Titles, search strings, filters, best job boards |
-| To know if you fit | `match` | 7/10 → Apply / Tailor / Skip |
-| To apply smarter | `apply` | Cover letter, referral ask, recruiter message |
-| To stay organised | `track` | Application tracker + pipeline view |
-| To crack interviews | `prep` · `mock` | Likely questions, STAR stories, mock scores |
-| A bigger hike | `salary` | Market range, hike target, negotiation scripts |
-| To grow skills | `learn` | Skill gap + week-by-week roadmap |
-| To keep momentum | `review` | Weekly score + next week's plan |
+- 🎯 **Hunting?** Glow up your CV, beat the ATS, find the right jobs, ace the interview, and ask for the bag.
+- 🧲 **Hiring?** Write job posts people actually read, screen CVs fairly, shortlist fast, and close your top pick.
 
-## ⚡ Install (pick one)
+Type a command or just talk. It figures out the rest.
 
-| App | How |
+## ⚡ install in 2 min
+
+| your app | do this |
 |---|---|
-| **Claude** | Upload [`dist/hiremode-skill.zip`](dist/hiremode-skill.zip) → [guide](platforms/claude/README.md) |
-| **ChatGPT** | Create a Custom GPT → [guide](platforms/chatgpt/README.md) |
-| **Gemini** | Create a Gem → [guide](platforms/gemini/README.md) |
-| **Any chat app** | Copy-paste one prompt → [guide](platforms/any-chat/README.md) |
-| **WhatsApp / Telegram** | Coming soon → [bots](bots/README.md) |
+| **Claude** | upload [`hiremode-skill.zip`](dist/hiremode-skill.zip) → [guide](platforms/claude/README.md) |
+| **ChatGPT** | make a Custom GPT with 1 file → [guide](platforms/chatgpt/README.md) |
+| **Gemini** | make a Gem with 1 file → [guide](platforms/gemini/README.md) |
+| **any other chat app** | copy-paste [one prompt](dist/hiremode-playbook.md) → [guide](platforms/any-chat/README.md) |
+| **WhatsApp / Telegram** | 🛠 cooking → [bots](bots/README.md) |
 
-Then type **`start`**.
+then type **`start`** if you're job hunting, or **`hire`** if you're recruiting.
 
-## 👀 See it work
+## 🎯 job seeker commands
 
-```
-ATS SCORE: 72/100
+| type this | you get | vibe |
+|---|---|---|
+| `start` | 2-min career profile + readiness score | the glow-up begins |
+| `cv` | rewritten CV, numbers in every line | resume ate |
+| `ats` | CV vs job post score out of 100 + exact fixes | beat the bots |
+| `find jobs` | job titles, search strings, filters, best job boards | stop doom-scrolling |
+| `match` | should you apply? score + verdict | shoot your shot or skip 🚩 |
+| `apply` | cover letter, referral ask, recruiter DM, follow-up | slide in professionally |
+| `track` | application tracker + pipeline view | no more "wait did I apply there?" |
+| `prep` | likely questions, STAR stories, company intel | walk in prepared |
+| `mock` | mock interview, score after every answer | practice > panic |
+| `salary` | market range, hike target, negotiation scripts | secure the bag 💰 |
+| `learn` | skill gap + week-by-week learning plan | level up |
+| `review` | weekly score + next week's plan | keep cooking 🔥 |
 
-Keyword match   ██████░░░░  60%
-Format          █████████░  90%
-Impact (numbers)██████░░░░  60%
-Role fit        ████████░░  80%
+## 🧲 recruiter commands
 
-Missing keywords: Power BI, stakeholder management
-Fix first:
-1. Add "Power BI" to Skills and your 2nd role bullet
-2. Add numbers to 3 bullets
-3. Move Projects above Education
+| type this | you get | vibe |
+|---|---|---|
+| `hire` | 2-min hiring brief + hire-ability check | know who you need |
+| `jd` | job post people read to the end | no "rockstar ninja" energy |
+| `screen` | one CV scored against the role | fair and fast |
+| `shortlist` | many CVs ranked side by side | top 3 in minutes |
+| `reach out` | sourcing search strings + candidate DMs | DMs that get replies |
+| `kit` | interview questions + scorecard | same bar for everyone |
+| `pipeline` | hiring tracker + funnel | nobody gets ghosted |
+| `offer` | offer email, closing call, counter-offer plan | close your top pick |
+| `reject` | kind, quick rejection message | be the recruiter people rate |
 
-Next step: paste the fixed CV and type ats again.
-```
+**anytime:** `menu` shows all commands · `mode seeker` / `mode recruiter` switches sides.
 
-More: [CV before → after](examples/cv-before-after.md) · [Sample chat](examples/sample-chat.md)
+## 👀 see it in action
 
-## 📁 Repo structure
+<img src="assets/preview.svg" alt="HireMode chat preview" width="100%">
+
+more: [CV before → after](examples/cv-before-after.md) · [seeker chat](examples/sample-chat.md) · [recruiter chat](examples/recruiter-chat.md)
+
+## 🔒 your data, your business
+
+no server, no database, no tracking. your profile and trackers live in your chat and your own sheet. [templates here](templates/README.md).
+
+## 📁 what's inside
 
 ```
 hiremode/
-├── core/          The playbook (single source of truth)
-├── platforms/     Ready-to-install packs: claude · chatgpt · gemini · any-chat
-├── dist/          hiremode-skill.zip (upload-ready)
-├── templates/     Tracker CSV, profile, weekly review
-├── examples/      Before/after CV, sample chat
-├── bots/          WhatsApp and Telegram (coming soon)
-├── docs/          Install, commands, roadmap, reel scripts
-└── scripts/       build.sh: rebuilds all packs from /core
+├── core/          the playbook (single source of truth)
+│   ├── seeker/      9 job seeker modules
+│   └── recruiter/   7 recruiter modules
+├── platforms/     install packs: claude · chatgpt · gemini · any-chat
+├── dist/          ready files: skill zip + one-file playbook
+├── templates/     trackers, profile, hiring brief
+├── examples/      before/after CV, sample chats
+├── assets/        logo, banner, preview
+├── bots/          WhatsApp + Telegram (soon)
+├── docs/          commands, roadmap, reel scripts
+└── scripts/       build.sh rebuilds every pack from /core
 ```
 
-## 🔒 Your data stays yours
+## ⭐ help it blow up
 
-HireMode has no server and no database. Your profile and tracker live in your own chat and your own sheet.
-
-## ⭐ Help it grow
-
-Star the repo, share your before/after ATS score with **#HireMode**, and open an issue with ideas.
+star the repo, post your before/after ATS score with **#HireMode**, and drop ideas in Issues. W's only.
 
 ---
 
-Made by **Sanket Manohar** · [MIT License](LICENSE)
+<div align="center">
+<img src="assets/logo.svg" width="56" alt="HireMode logo"><br>
+made by <b>Sanket Manohar</b> · <a href="LICENSE">MIT</a>
+</div>
