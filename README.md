@@ -11,7 +11,7 @@
 <img src="https://img.shields.io/badge/sign--up-none-C4B5FD?style=for-the-badge&labelColor=0E0B1A" alt="no sign-up">
 <img src="https://img.shields.io/badge/license-MIT-FDBA74?style=for-the-badge&labelColor=0E0B1A" alt="MIT">
 
-[⚡ Install](#-install-in-2-min) · [🎯 Seeker commands](#-job-seeker-commands) · [🧲 Recruiter commands](#-recruiter-commands) · [👀 Demo](#-see-it-in-action)
+[⚡ Install](#-install-in-2-min) · [🖥 Desktop app](#-hiremode-studio-desktop-app) · [🎯 Seeker commands](#-job-seeker-commands) · [🧲 Recruiter commands](#-recruiter-commands) · [👀 Demo](#-see-it-in-action)
 
 </div>
 
@@ -34,9 +34,21 @@ Type a command or just talk. It figures out the rest.
 | **ChatGPT** | make a Custom GPT with 1 file → [guide](platforms/chatgpt/README.md) |
 | **Gemini** | make a Gem with 1 file → [guide](platforms/gemini/README.md) |
 | **any other chat app** | copy-paste [one prompt](dist/hiremode-playbook.md) → [guide](platforms/any-chat/README.md) |
+| **Mac / Windows app** | download HireMode Studio → [guide](app/README.md) |
 | **WhatsApp / Telegram** | 🛠 cooking → [bots](bots/README.md) |
 
 then type **`start`** if you're job hunting, or **`hire`** if you're recruiting.
+
+## 🖥 HireMode Studio (desktop app)
+
+drag, link, run. your whole job hunt (or hiring) as a flow, on your own computer.
+
+<img src="assets/studio.png" alt="HireMode Studio" width="100%">
+
+- 🧩 node canvas with 21 skills + 7 ready-made flows
+- 🏠 runs **fully offline** with Ollama or LM Studio, or plug in any engine with your own key
+- 🔒 everything saved locally, keys encrypted
+- 💻 Mac + Windows (+ Linux) → [download + guide](app/README.md)
 
 ## 🎯 job seeker commands
 
@@ -79,7 +91,7 @@ more: [CV before → after](examples/cv-before-after.md) · [seeker chat](exampl
 
 ## 🔒 your data, your business
 
-no server, no database, no tracking. your profile and trackers live in your chat and your own sheet. [templates here](templates/README.md).
+no server, no database, no tracking. the desktop app can run 100% offline. your profile and trackers live in your chat and your own sheet. [templates here](templates/README.md).
 
 ## 📁 what's inside
 
@@ -88,6 +100,7 @@ hiremode/
 ├── core/          the playbook (single source of truth)
 │   ├── seeker/      9 job seeker modules
 │   └── recruiter/   7 recruiter modules
+├── app/           HireMode Studio desktop app (Mac + Windows)
 ├── platforms/     install packs: claude · chatgpt · gemini · any-chat
 ├── dist/          ready files: skill zip + one-file playbook
 ├── templates/     trackers, profile, hiring brief
