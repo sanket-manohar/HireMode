@@ -6,10 +6,10 @@
 
 **your CV, job hunt, interviews and salary talks, in one chat. and if you're hiring, we got you too.**
 
-<img src="https://img.shields.io/badge/price-free-D9F99D?style=for-the-badge&labelColor=0E0B1A" alt="free">
-<img src="https://img.shields.io/badge/setup-2_min-F9A8D4?style=for-the-badge&labelColor=0E0B1A" alt="2 min setup">
-<img src="https://img.shields.io/badge/sign--up-none-C4B5FD?style=for-the-badge&labelColor=0E0B1A" alt="no sign-up">
-<img src="https://img.shields.io/badge/license-MIT-FDBA74?style=for-the-badge&labelColor=0E0B1A" alt="MIT">
+<img src="https://img.shields.io/badge/price-free-12B886?style=for-the-badge&labelColor=1F1B2D" alt="free">
+<img src="https://img.shields.io/badge/setup-2_min-FF6A3D?style=for-the-badge&labelColor=1F1B2D" alt="2 min setup">
+<img src="https://img.shields.io/badge/sign--up-none-6C47FF?style=for-the-badge&labelColor=1F1B2D" alt="no sign-up">
+<img src="https://img.shields.io/badge/license-MIT-E8457C?style=for-the-badge&labelColor=1F1B2D" alt="MIT">
 
 [⚡ Install](#-install-in-2-min) · [🖥 Desktop app](#-hiremode-studio-desktop-app) · [🎯 Seeker commands](#-job-seeker-commands) · [🧲 Recruiter commands](#-recruiter-commands) · [👀 Demo](#-see-it-in-action)
 
@@ -45,7 +45,7 @@ drag, link, run. your whole job hunt (or hiring) as a flow, on your own computer
 
 <img src="assets/studio.png" alt="HireMode Studio" width="100%">
 
-- 🧩 node canvas with 21 skills + 7 ready-made flows
+- 🧩 bright node canvas: square nodes, lined wires, custom icons, 21 skills + 7 ready-made flows
 - 🏠 runs **fully offline** with Ollama or LM Studio, or plug in any engine with your own key
 - 🔒 everything saved locally, keys encrypted
 - 💻 Mac + Windows (+ Linux) → [download + guide](app/README.md)

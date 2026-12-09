@@ -1,49 +1,81 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#7C3AED"/>
-      <stop offset="0.55" stop-color="#EC4899"/>
-      <stop offset="1" stop-color="#F97316"/>
-    </linearGradient>
-    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#C4B5FD"/>
-      <stop offset="0.5" stop-color="#F9A8D4"/>
-      <stop offset="1" stop-color="#FDBA74"/>
-    </linearGradient>
-    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="60"/></filter>
-    <clipPath id="c"><rect width="1200" height="440" rx="32"/></clipPath>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#D6D0C3"/></pattern>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="70"/></filter>
+    <filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .25 0 0 0 .1 0"/></filter>
+    <clipPath id="c"><rect width="1200" height="440" rx="28"/></clipPath>
   </defs>
   <g clip-path="url(#c)">
-  <rect width="1200" height="440" rx="32" fill="#0E0B1A"/>
-  <circle cx="160" cy="80" r="140" fill="#7C3AED" opacity=".55" filter="url(#blur)"/>
-  <circle cx="1080" cy="380" r="160" fill="#EC4899" opacity=".45" filter="url(#blur)"/>
-  <circle cx="900" cy="40" r="90" fill="#84CC16" opacity=".35" filter="url(#blur)"/>
+    <rect width="1200" height="440" fill="#F6F4EF"/>
+    <circle cx="140" cy="60" r="160" fill="#6C47FF" opacity=".16" filter="url(#blur)"/>
+    <circle cx="1100" cy="40" r="170" fill="#FF6A3D" opacity=".16" filter="url(#blur)"/>
+    <circle cx="980" cy="430" r="170" fill="#12B886" opacity=".15" filter="url(#blur)"/>
+    <circle cx="420" cy="460" r="140" fill="#E8457C" opacity=".10" filter="url(#blur)"/>
+    <rect width="1200" height="440" fill="url(#dots)"/>
+    <rect width="1200" height="440" filter="url(#noise)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="438" rx="27" fill="none" stroke="#CFC9BC" stroke-width="2"/>
+
+  <!-- logo + wordmark -->
+  <g transform="translate(72 84) scale(.34)">
+    <rect x="10" y="10" width="236" height="236" rx="56" fill="#FBFAF7" stroke="#1F1B2D" stroke-width="10"/>
+    <path d="M86 92 C 128 92, 128 128, 156 128 M86 164 C 128 164, 128 128, 156 128" fill="none" stroke="#1F1B2D" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="72" cy="92" r="22" fill="#6C47FF" stroke="#1F1B2D" stroke-width="10"/>
+    <circle cx="72" cy="164" r="22" fill="#12B886" stroke="#1F1B2D" stroke-width="10"/>
+    <rect x="146" y="92" width="72" height="72" rx="18" fill="#FF6A3D" stroke="#1F1B2D" stroke-width="10"/>
+    <path d="M182 146 V112 M168 125 L182 111 L196 125" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="170" y="140" font-family="'Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="62" fill="#1F1B2D" letter-spacing="-2">HireMode</text>
+  <text x="74" y="214" font-family="'Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="40" fill="#1F1B2D" letter-spacing="-1">Turn your chat into a</text>
+  <text x="74" y="262" font-family="'Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="40" fill="#FF6A3D" letter-spacing="-1">job-hunting machine.</text>
+  <text x="74" y="304" font-family="'Helvetica Neue',Arial,sans-serif" font-size="19" fill="#6E6880">CV · ATS score · job search · interviews · salary · hiring</text>
+
+  <g font-family="'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700">
+    <g transform="translate(74 336)"><rect width="128" height="38" rx="19" fill="#fff" stroke="#12B886" stroke-width="1.6"/><circle cx="20" cy="19" r="5" fill="#12B886"/><text x="34" y="24" fill="#0B7A5A">job seekers</text></g>
+    <g transform="translate(214 336)"><rect width="118" height="38" rx="19" fill="#fff" stroke="#E8457C" stroke-width="1.6"/><circle cx="20" cy="19" r="5" fill="#E8457C"/><text x="34" y="24" fill="#B42357">recruiters</text></g>
+    <g transform="translate(344 336)"><rect width="142" height="38" rx="19" fill="#fff" stroke="#6C47FF" stroke-width="1.6"/><circle cx="20" cy="19" r="5" fill="#6C47FF"/><text x="34" y="24" fill="#4B2FD6">free + offline</text></g>
   </g>
 
-  <g transform="translate(96 92) scale(0.62)">
-    <rect x="8" y="8" width="240" height="240" rx="64" fill="url(#g)"/>
-    <rect x="8" y="8" width="240" height="240" rx="64" fill="none" stroke="#0E0B1A" stroke-width="10"/>
-    <path d="M146 40 L70 142 H122 L106 216 L186 108 H134 Z" fill="#D9F99D" stroke="#0E0B1A" stroke-width="10" stroke-linejoin="round"/>
-  </g>
-
-  <text x="276" y="196" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="900" font-size="108" fill="url(#t)" letter-spacing="-3">HireMode</text>
-  <text x="282" y="244" font-family="'Helvetica Neue',Arial,sans-serif" font-size="30" fill="#F5F3FF" opacity=".92">turn your chat into a job-hunting machine</text>
-
-  <g font-family="'Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700">
-    <g transform="translate(96 318)">
-      <rect width="196" height="48" rx="24" fill="#D9F99D"/><text x="98" y="31" text-anchor="middle" fill="#0E0B1A">job seekers</text>
+  <!-- node flow illustration -->
+  <g font-family="'Helvetica Neue',Arial,sans-serif" text-anchor="middle">
+    <path d="M718 182 C 762 182, 762 220, 806 220 M718 280 C 762 280, 762 220, 806 220 M886 220 L 956 220" fill="none" stroke="#A8A2B4" stroke-width="2.4"/>
+    <path d="M1036 220 C 1060 220, 1060 220, 1076 220" fill="none" stroke="#FF6A3D" stroke-width="2.6" stroke-dasharray="6 6"/>
+    <!-- CV input -->
+    <g transform="translate(640 146)">
+      <rect width="72" height="72" rx="14" fill="#fff" stroke="#CFC9BC" stroke-width="1.8"/>
+      <g transform="translate(18 18) scale(1.5)" fill="none" stroke="#6C47FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="3" fill="#6C47FF26"/><path d="M9 8h6M9 12h6M9 16h3"/></g>
+      <circle cx="72" cy="36" r="5.5" fill="#fff" stroke="#CFC9BC" stroke-width="1.6"/>
     </g>
-    <g transform="translate(306 318)">
-      <rect width="176" height="48" rx="24" fill="#F9A8D4"/><text x="88" y="31" text-anchor="middle" fill="#0E0B1A">recruiters</text>
+    <text x="676" y="252" font-size="0">.</text>
+    <g transform="translate(640 244)">
+      <rect width="72" height="72" rx="14" fill="#fff" stroke="#CFC9BC" stroke-width="1.8"/>
+      <g transform="translate(18 18) scale(1.5)" fill="none" stroke="#6C47FF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="13" height="10" rx="2" fill="#6C47FF26"/><path d="M7 8V6.5A1.5 1.5 0 0 1 8.5 5h2A1.5 1.5 0 0 1 12 6.5V8"/><circle cx="17" cy="15" r="3.2"/><path d="m19.4 17.4 2.1 2.1"/></g>
+      <circle cx="72" cy="36" r="5.5" fill="#fff" stroke="#CFC9BC" stroke-width="1.6"/>
     </g>
-    <g transform="translate(496 318)">
-      <rect width="178" height="48" rx="24" fill="none" stroke="#C4B5FD" stroke-width="2"/><text x="89" y="31" text-anchor="middle" fill="#C4B5FD">CV glow-up</text>
+    <text x="676" y="340" font-size="13" font-weight="700" fill="#1F1B2D">CV + job post</text>
+    <!-- ATS -->
+    <g transform="translate(806 180)">
+      <rect width="80" height="80" rx="15" fill="#fff" stroke="#12B886" stroke-width="2"/>
+      <g transform="translate(19 19) scale(1.75)" fill="none" stroke="#12B886" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16a9 9 0 0 1 18 0Z" fill="#12B88626" stroke="none"/><path d="M3 16a9 9 0 0 1 18 0"/><path d="M12 16l4-5"/><circle cx="12" cy="16" r="1.6" fill="#12B886"/><path d="M6 20h12"/></g>
+      <circle cx="80" cy="0" r="11" fill="#12B886" stroke="#F6F4EF" stroke-width="3"/><path d="M75 0 l3.5 3.5 6-6.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="0" cy="40" r="5.5" fill="#fff" stroke="#CFC9BC" stroke-width="1.6"/><circle cx="80" cy="40" r="5.5" fill="#fff" stroke="#CFC9BC" stroke-width="1.6"/>
     </g>
-    <g transform="translate(688 318)">
-      <rect width="160" height="48" rx="24" fill="none" stroke="#C4B5FD" stroke-width="2"/><text x="80" y="31" text-anchor="middle" fill="#C4B5FD">ATS score</text>
+    <text x="846" y="284" font-size="14" font-weight="700" fill="#1F1B2D">ATS Score</text>
+    <text x="846" y="302" font-size="12" fill="#9A94A8">72 → 91</text>
+    <!-- CV glow-up -->
+    <g transform="translate(956 180)">
+      <rect width="80" height="80" rx="15" fill="#fff" stroke="#FF6A3D" stroke-width="2"/>
+      <rect x="-7" y="-7" width="94" height="94" rx="20" fill="none" stroke="#FF6A3D" stroke-opacity=".25" stroke-width="5"/>
+      <g transform="translate(19 19) scale(1.75)" fill="none" stroke="#12B886" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="13" height="18" rx="2.5" fill="#12B88626"/><path d="M7.5 8h6M7.5 11.5h4"/><path d="m18 13 1.1 2.3 2.4.3-1.8 1.7.5 2.4-2.2-1.2-2.2 1.2.5-2.4-1.8-1.7 2.4-.3Z" fill="#12B886" stroke="none"/></g>
+      <circle cx="0" cy="40" r="5.5" fill="#fff" stroke="#CFC9BC" stroke-width="1.6"/><circle cx="80" cy="40" r="5.5" fill="#fff" stroke="#CFC9BC" stroke-width="1.6"/>
     </g>
-    <g transform="translate(862 318)">
-      <rect width="234" height="48" rx="24" fill="none" stroke="#FDBA74" stroke-width="2"/><text x="117" y="31" text-anchor="middle" fill="#FDBA74">secure the bag</text>
+    <text x="996" y="284" font-size="14" font-weight="700" fill="#1F1B2D">CV Glow-up</text>
+    <text x="996" y="302" font-size="12" fill="#FF6A3D">running…</text>
+    <!-- offer -->
+    <g transform="translate(1076 184)">
+      <rect width="72" height="72" rx="14" fill="#fff" stroke="#CFC9BC" stroke-width="1.8" stroke-dasharray="5 5"/>
+      <g transform="translate(18 18) scale(1.5)" fill="none" stroke="#F59F00" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="13" rx="2.5" fill="#F59F002e"/><path d="M7 9.5h6M7 13h4"/><circle cx="17" cy="15" r="3" fill="#fff"/><path d="m15.5 17.5-1 4 2.5-1.3 2.5 1.3-1-4"/></g>
     </g>
+    <text x="1112" y="280" font-size="14" font-weight="700" fill="#1F1B2D">Offer</text>
   </g>
 </svg>

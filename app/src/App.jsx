@@ -14,9 +14,9 @@ import { TEMPLATES } from './lib/templates.js';
 import { order, gatherInputs, buildMessages, runSkill } from './lib/runner.js';
 
 const nodeTypes = { studio: StudioNode };
-const edgeDefaults = { type: 'smoothstep', markerEnd: { type: MarkerType.ArrowClosed, width: 18, height: 18, color: '#A78BFA' } };
+const edgeDefaults = { type: 'default', markerEnd: { type: MarkerType.ArrowClosed, width: 16, height: 16, color: '#A8A2B4' } };
 const uid = () => Math.random().toString(36).slice(2, 9);
-const withArrows = (edges) => edges.map((e) => ({ ...edgeDefaults, ...e, animated: false }));
+const withArrows = (edges) => edges.map((e) => ({ ...e, ...edgeDefaults, animated: false, className: undefined }));
 const clean = (nodes) => nodes.map(({ id, type, position, data }) => ({ id, type, position, data: { ...data, status: undefined } }));
 
 function Studio() {
@@ -129,7 +129,7 @@ function Studio() {
         }
         setEdges((es) => es.map((e) => (e.target === n.id ? { ...e, animated: false, className: 'done' } : e)));
       }
-      if (!ctrl.signal.aborted) flash('Flow done ✓ click a node to see its result');
+      if (!ctrl.signal.aborted) flash('Flow done ✓ click any node to see its result');
     } catch (e) {
       if (!ctrl.signal.aborted) flash('Flow stopped: ' + e.message);
     } finally {
@@ -146,21 +146,25 @@ function Studio() {
     <div className={`app ${bridge && window.hm?.platform === 'darwin' ? 'mac' : ''}`}>
       <header className="topbar">
         <div className="brand"><img src={logo} alt="" /><span>HireMode <em>Studio</em></span></div>
-        <div className="flow-switch">
-          <span className="flow-pick"><Icon name="ChevronDown" size={15} /><select value={activeId || ''} onChange={(e) => openFlow(e.target.value)}>
-            {current.map((f) => <option key={f.id} value={f.id}>{f.name}</option>)}
-          </select></span>
-          <input className="flow-name" value={activeFlow?.name || ''} onChange={(e) => renameFlow(e.target.value)} />
-          <button className="icon-btn" title="New flow" onClick={() => setModal('templates')}><Icon name="Plus" /></button>
-          <button className="icon-btn" title="Delete flow" onClick={deleteFlow}><Icon name="Trash2" /></button>
+        <div className="crumbs">
+          <Icon name="Workflow" size={15} />
+          <div className="flow-switch">
+            <span className="flow-pick" title="Switch flow"><Icon name="ChevronsUpDown" size={14} /><select value={activeId || ''} onChange={(e) => openFlow(e.target.value)}>
+              {current.map((f) => <option key={f.id} value={f.id}>{f.name}</option>)}
+            </select></span>
+            <input className="flow-name" value={activeFlow?.name || ''} onChange={(e) => renameFlow(e.target.value)} />
+            <button className="icon-btn" title="New flow" onClick={() => setModal('templates')}><Icon name="Plus" size={15} /></button>
+            <button className="icon-btn" title="Delete flow" onClick={deleteFlow}><Icon name="Trash2" size={15} /></button>
+          </div>
+          <span className="saved"><Icon name="HardDrive" size={12} /> saved on this computer</span>
         </div>
         <div className="actions">
-          <button className="btn ghost" onClick={() => setModal('templates')}><Icon name="LayoutTemplate" /> Templates</button>
-          <button className="btn ghost" onClick={() => setModal('engines')}>
-            <span className={`dot ${defEngine?.local ? 'local' : 'cloud'}`} /> {defEngine ? defEngine.name : 'Engines'}
+          <button className="btn ghost" onClick={() => setModal('templates')}><Icon name="LayoutGrid" size={15} /> Templates</button>
+          <button className="btn" onClick={() => setModal('engines')}>
+            <span className={`dot ${defEngine?.local ? 'local' : 'cloud'}`} /> {defEngine ? defEngine.name : 'Engines'} <Icon name="ChevronDown" size={14} />
           </button>
           <motion.button className={`btn run ${running ? 'stop' : ''}`} onClick={run} whileTap={{ scale: 0.96 }}>
-            <Icon name={running ? 'Square' : 'Play'} /> {running ? 'Stop' : 'Run'}
+            <Icon name={running ? 'Square' : 'Play'} size={15} /> {running ? 'Stop' : 'Run flow'}
           </motion.button>
         </div>
       </header>
@@ -172,16 +176,18 @@ function Studio() {
             nodes={nodes} edges={edges} nodeTypes={nodeTypes}
             onNodesChange={onNodesChange} onEdgesChange={onEdgesChange} onConnect={onConnect}
             onNodeClick={(_, n) => setSelected(n.id)} onPaneClick={() => setSelected(null)}
-            defaultEdgeOptions={edgeDefaults} colorMode="dark" fitView minZoom={0.3} maxZoom={1.8}
+            defaultEdgeOptions={edgeDefaults} colorMode="light" fitView minZoom={0.3} maxZoom={1.8}
             proOptions={{ hideAttribution: true }} deleteKeyCode={['Delete', 'Backspace']}
           >
-            <Background variant="dots" gap={22} size={1.6} color="#2E2650" />
-            <MiniMap pannable zoomable nodeColor={(n) => (n.data.kind === 'skill' ? '#A78BFA' : n.data.kind === 'output' ? '#FDBA74' : '#D9F99D')} maskColor="rgba(14,11,26,.7)" />
+            <Background variant="dots" gap={20} size={1.4} color="#CFC9BC" />
+            <MiniMap pannable zoomable nodeColor={(n) => (n.data.kind === 'output' ? '#F59F00' : n.data.kind === 'skill' ? (n.data.cmd && ['hire','jd','screen','shortlist','reach out','kit','pipeline','offer','reject'].includes(n.data.cmd) ? '#E8457C' : '#12B886') : '#6C47FF')} nodeBorderRadius={6} maskColor="rgba(246,244,239,.75)" />
             <Controls showInteractive={false} />
           </ReactFlow>
           {!nodes.length && (
-            <div className="empty"><h2>⚡ empty canvas</h2><p>drag nodes from the left, or pick a template</p>
-              <button className="btn primary" onClick={() => setModal('templates')}>Browse templates</button></div>
+            <div className="empty">
+              <button className="add-first" onClick={() => setModal('templates')}><Icon name="Plus" size={30} /></button>
+              <b>Add your first step</b><span>drag a node from the left, or pick a template</span>
+            </div>
           )}
         </main>
         <AnimatePresence>

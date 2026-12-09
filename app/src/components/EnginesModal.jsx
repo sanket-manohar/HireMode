@@ -31,13 +31,13 @@ export default function EnginesModal({ engines, defaultId, onChange, onDefault, 
           ))}
           <h4>Add engine</h4>
           <div className="preset-grid">
-            {PRESETS.map((p) => <button key={p.type} className="preset" onClick={() => add(p)}>{p.local ? '🏠' : '☁️'} {p.name}</button>)}
+            {PRESETS.map((p) => <button key={p.type} className="preset" onClick={() => add(p)}><span className={`dot ${p.local ? 'local' : 'cloud'}`} /> {p.name}</button>)}
           </div>
         </div>
 
         {cur ? (
           <div className="engine-form">
-            <p className="note">{cur.local ? '🏠 Runs on this computer. Nothing leaves your machine.' : '☁️ Sends the flow inputs to this service using your own key.'}<br />{cur.note}</p>
+            <p className="note">{cur.local ? 'Runs on this computer. Nothing leaves your machine.' : 'Sends the flow inputs to this service using your own key.'}<br />{cur.note}</p>
             <label className="field">Name<input value={cur.name} onChange={(e) => update({ name: e.target.value })} /></label>
             {cur.type !== 'demo' && (
               <>

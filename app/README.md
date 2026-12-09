@@ -5,7 +5,7 @@ The HireMode playbook as a desktop app for **Mac and Windows**. Drag nodes, link
 ![HireMode Studio](../assets/studio.png)
 
 ## ✨ What you get
-- **Node canvas:** inputs (text, files) → skills (ATS Score, Match, Shortlist…) → results. Animated wires show the flow live.
+- **Bright node canvas:** paper-textured, square nodes with HireMode's own icon set. Inputs → skills (ATS Score, Match, Shortlist…) → results, with live wires while it runs.
 - **21 skill nodes** for 🎯 job seekers and 🧲 recruiters, built from the same [`/core`](../core) playbook.
 - **7 ready-made flows:** CV Glow-up, Should I Apply?, Interview Ready, Level Up, Hire Fast, Screen & Shortlist, Blank canvas.
 - **Connect any engine:** 🏠 Ollama or LM Studio (free, offline, nothing leaves your computer), or ☁️ OpenAI, Gemini, Claude, Groq, OpenRouter, or any server with a `/chat/completions` endpoint. Mix engines per node.

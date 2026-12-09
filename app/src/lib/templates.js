@@ -7,7 +7,7 @@ const make = (name, side, emoji, blurb, rows, links) => ({
   name, side, emoji, blurb,
   build: () => ({
     nodes: rows.map(([[id, data], x, y]) => ({ id, type: 'studio', position: { x, y }, data: { ...data } })),
-    edges: links.map(([s, t]) => ({ id: `${s}-${t}`, source: s, target: t, type: 'smoothstep' })),
+    edges: links.map(([s, t]) => ({ id: `${s}-${t}`, source: s, target: t, type: 'default' })),
   }),
 });
 
